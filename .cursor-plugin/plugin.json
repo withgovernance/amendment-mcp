@@ -1,0 +1,25 @@
+{
+  "name": "amendment",
+  "displayName": "Amendment",
+  "description": "Current, cited U.S. law your agent can call, with the money behind it attached.",
+  "version": "1.0.0",
+  "author": {
+    "name": "The Governance Company",
+    "url": "https://amendment.app"
+  },
+  "homepage": "https://amendment.app/data",
+  "repository": "https://github.com/withgovernance/amendment-mcp",
+  "license": "MIT",
+  "keywords": [
+    "law",
+    "legislation",
+    "bills",
+    "congress",
+    "us-code",
+    "cfr",
+    "lobbying",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./.mcp.json"
+}

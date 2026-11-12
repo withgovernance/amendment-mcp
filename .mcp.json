@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "amendment": {
+      "type": "http",
+      "url": "https://mcp.amendment.app/mcp"
+    }
+  }
+}

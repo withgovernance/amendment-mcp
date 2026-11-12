@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "amendment",
+  "description": "Amendment plugin marketplace for Claude Code",
+  "owner": {
+    "name": "The Governance Company",
+    "email": "hello@amendment.app"
+  },
+  "plugins": [
+    {
+      "name": "amendment",
+      "description": "Current, cited U.S. law your agent can call, with the money behind it attached.",
+      "version": "1.0.0",
+      "author": {
+        "name": "The Governance Company",
+        "email": "hello@amendment.app"
+      },
+      "source": "./",
+      "category": "research",
+      "homepage": "https://amendment.app/data"
+    }
+  ]
+}

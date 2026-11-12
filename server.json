@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.amendment/amendment",
+  "description": "Current, cited U.S. law your agent can call, with the money behind it attached.",
+  "title": "Amendment",
+  "version": "1.0.0",
+  "websiteUrl": "https://amendment.app/data",
+  "icons": [
+    {
+      "src": "https://www.amendment.app/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://www.amendment.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.amendment.app/mcp"
+    }
+  ]
+}

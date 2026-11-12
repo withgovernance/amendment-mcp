@@ -1,0 +1,13 @@
+{
+  "name": "amendment",
+  "version": "1.0.0",
+  "description": "Current, cited U.S. law your agent can call, with the money behind it attached.",
+  "mcpServers": {
+    "amendment": {
+      "httpUrl": "https://mcp.amendment.app/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

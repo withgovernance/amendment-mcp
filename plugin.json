@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "amendment",
+  "version": "1.0.0",
+  "description": "Current, cited U.S. law your agent can call, with the money behind it attached.",
+  "author": {
+    "name": "The Governance Company",
+    "url": "https://amendment.app"
+  },
+  "keywords": [
+    "law",
+    "legislation",
+    "bills",
+    "congress",
+    "us-code",
+    "cfr",
+    "lobbying",
+    "mcp"
+  ],
+  "license": "MIT"
+}
