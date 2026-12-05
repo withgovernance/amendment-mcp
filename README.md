@@ -71,6 +71,14 @@ gemini extensions install https://github.com/withgovernance/amendment-mcp
 
 Then run `/mcp auth amendment` to sign in.
 
+### Antigravity
+
+```bash
+agy plugin install https://github.com/withgovernance/amendment-mcp
+```
+
+Then run `/mcp`, pick `amendment`, and choose **Authenticate** to sign in.
+
 ### Other clients (Cline, Kiro, Windsurf and the rest)
 
 Add a remote server with this config, then complete the OAuth sign-in your client opens:
