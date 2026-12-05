@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "amendment",
+  "displayName": "Amendment",
+  "version": "1.0.0",
+  "description": "Current, cited U.S. law your agent can call, with the money behind it attached: bills from every legislature, the U.S. Code, the C.F.R. and lobbying.",
+  "logo": "assets/logo-padded.svg",
+  "suggestedPrompts": [
+    "Quote 26 U.S.C. 45Y.",
+    "What does California SB 53 do and where is it in the process?",
+    "Which federal bills on data-center energy use moved this session?"
+  ],
+  "author": {
+    "name": "The Governance Company",
+    "email": "hello@amendment.app",
+    "url": "https://amendment.app"
+  },
+  "homepage": "https://amendment.app/data",
+  "repository": "https://github.com/withgovernance/amendment-mcp",
+  "license": "MIT",
+  "keywords": [
+    "law",
+    "legislation",
+    "bills",
+    "congress",
+    "us-code",
+    "cfr",
+    "lobbying",
+    "mcp"
+  ]
+}
