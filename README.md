@@ -16,7 +16,14 @@ This repository holds the connection config and plugin manifests for the hosted 
 | Account | Free plan, no card: [amendment.app/pricing](https://amendment.app/pricing) |
 | MCP Registry | `app.amendment/amendment` |
 
-## Connect
+## Add from a directory
+
+- [**Add to Claude**](https://claude.ai/directory/amendment): Amendment’s listing in Claude’s directory.
+- [**Add to ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6af2256f36f08191aeb8583233cb6343): Amendment’s listing in ChatGPT’s plugin directory.
+
+Open the listing, connect, then sign in with your Amendment account. To set it up by hand, or in another client, use the steps below.
+
+## Connect manually
 
 ### Claude (claude.ai and Claude Desktop)
 
@@ -37,7 +44,7 @@ Then run `/mcp`, pick `amendment`, and sign in. Or install it as a plugin:
 
 ### ChatGPT
 
-On chatgpt.com, open **Plugins**, select **+**, then **Add custom MCP server**. Name it Amendment, paste `https://mcp.amendment.app/mcp`, choose OAuth, then sign in. Custom MCP servers need a Business, Enterprise or Edu plan.
+On chatgpt.com, open **Plugins**, select **+**, then **Add custom MCP server**. Name it Amendment, paste `https://mcp.amendment.app/mcp`, choose OAuth, then sign in. Adding a custom server by hand needs a Business, Enterprise or Edu plan.
 
 ### Cursor
 
