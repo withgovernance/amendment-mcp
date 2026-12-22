@@ -4,7 +4,7 @@
 
 Current, cited U.S. law your agent can call, with the money behind it attached.
 
-[Amendment](https://amendment.app/data) gives AI assistants current U.S. law and legislation, cited to the official source. Look up bills from Congress, all 50 state legislatures and D.C. (status, sponsors, history and text); quote the current U.S. Code, C.F.R. and Constitution; search state statutes and regulations; and look up politicians, offices and elections. Paid plans add federal lobbying filings joined to SEC companies: who lobbies on a bill, spend by company, and the top spenders. Every answer links the Amendment page and the official source, and clients that render MCP Apps show interactive cards for bills, laws, politicians and companies.
+[Amendment](https://amendment.app/data) gives AI assistants current U.S. law and legislation, cited to the official source. Look up bills from Congress, all 50 state legislatures and D.C. (status, sponsors, history and text); quote the current U.S. Code, C.F.R. and Constitution; search state statutes and regulations; and look up politicians, offices and elections. It also covers federal lobbying filings joined to SEC companies: who lobbies on a bill, spend by company, and the top spenders. Every answer links the Amendment page and the official source, and clients that render MCP Apps show interactive cards for bills, laws, politicians and companies. Every plan has the same data; paid plans raise the usage limit.
 
 This repository holds the connection config and plugin manifests for the hosted server. The server itself is a hosted service; there is nothing to install or run locally.
 
@@ -16,7 +16,14 @@ This repository holds the connection config and plugin manifests for the hosted 
 | Account | Free plan, no card: [amendment.app/pricing](https://amendment.app/pricing) |
 | MCP Registry | `app.amendment/amendment` |
 
-## Connect
+## Add from a directory
+
+- [**Add to Claude**](https://claude.ai/directory/amendment): Amendment’s listing in Claude’s directory.
+- [**Add to ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6af2256f36f08191aeb8583233cb6343): Amendment’s listing in ChatGPT’s plugin directory.
+
+Open the listing, connect, then sign in with your Amendment account. To set it up by hand, or in another client, use the steps below.
+
+## Connect manually
 
 ### Claude (claude.ai and Claude Desktop)
 
@@ -37,7 +44,7 @@ Then run `/mcp`, pick `amendment`, and sign in. Or install it as a plugin:
 
 ### ChatGPT
 
-On chatgpt.com, open **Plugins**, select **+**, then **Add custom MCP server**. Name it Amendment, paste `https://mcp.amendment.app/mcp`, choose OAuth, then sign in. Custom MCP servers need a Business, Enterprise or Edu plan.
+On chatgpt.com, open **Plugins**, select **+**, then **Add custom MCP server**. Name it Amendment, paste `https://mcp.amendment.app/mcp`, choose OAuth, then sign in. Adding a custom server by hand needs a Business, Enterprise or Edu plan.
 
 ### Cursor
 
@@ -100,7 +107,7 @@ Ask something only Amendment can answer:
 - “Quote 26 U.S.C. 45Y.”
 - “What does California SB 53 do and where is it in the process?”
 - “Which federal bills on data-center energy use moved this session?”
-- “Who lobbies on H.R. 1, and how much did they spend?” (paid plans)
+- “Who lobbies on H.R. 1, and how much did they spend?”
 - “Follow H.R. 1 and show me what I follow.”
 
 A working connection calls a search tool and comes back with real bills or law text, each linked to its Amendment page and the official source.
